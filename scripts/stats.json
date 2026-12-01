@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-30",
- "contributions": 688,
- "commits": 604,
+ "updated": "2026-12-01",
+ "contributions": 660,
+ "commits": 578,
  "prs": 55,
  "issues": 2,
- "repos": 24,
+ "repos": 22,
  "stars": 1,
  "followers": 16,
  "current_streak": 0,
@@ -47,10 +47,10 @@
   0,
   0,
   0,
-  82,
+  61,
   7,
   1,
-  2,
+  1,
   11,
   0,
   6,
@@ -61,29 +61,29 @@
   43,
   62,
   89,
-  73,
+  67,
   0
  ],
  "languages": [
   [
    "HTML",
-   54.7
+   53.8
   ],
   [
    "CSS",
-   16.8
+   17.1
   ],
   [
    "Python",
-   15.1
+   15.4
   ],
   [
    "Twig",
-   8.3
+   8.5
   ],
   [
    "PHP",
-   5.1
+   5.2
   ]
  ]
 }
