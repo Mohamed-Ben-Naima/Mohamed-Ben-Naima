@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "contributions": 703,
  "commits": 605,
  "prs": 56,
@@ -10,7 +10,6 @@
  "current_streak": 1,
  "longest_streak": 14,
  "weeks": [
-  0,
   0,
   0,
   0,
@@ -62,7 +61,8 @@
   89,
   73,
   4,
-  33
+  33,
+  0
  ],
  "languages": [
   [
