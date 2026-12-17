@@ -1,20 +1,21 @@
-<p align="center"><img src="assets/hero.svg" width="100%" alt="Mohamed Ben Naima — Full-Stack Developer and Cybersecurity &amp; Cloud Engineer" /></p>
+<p align="center"><img src="assets/hero.svg" width="100%" alt="Mohamed Ben Naima — Cybersecurity &amp; Cloud Engineering Student, Tunisia" /></p>
 
 <p align="center">
-  <i>Full-stack engineer specialised in cybersecurity &amp; cloud — shipping secure web platforms, industrial ERPs and cloud-deployed infrastructure. I build systems, then try to break them.</i>
+  <b>Mohamed Ben Naima</b> · محمد بن نائمة<br/>
+  <i>Final-year cybersecurity &amp; cloud engineering student at ESPRIM, Tunisia. I build secure systems, then try to break them: identity, DevSecOps pipelines, networks and the SOC that watches them.</i>
 </p>
 
 <p align="center">
   <a href="https://mohamed-ben-naima.netlify.app/"><img src="assets/btn-portfolio.svg" height="48" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/mohamed-ben-naima"><img src="assets/btn-linkedin.svg" height="48" alt="LinkedIn" /></a>
-  <a href="https://raw.githubusercontent.com/{{OWNER}}/{{REPO}}/main/cv.pdf"><img src="assets/btn-cv.svg" height="48" alt="Download CV" /></a>
+  <a href="https://mohamed-ben-naima.netlify.app/assets/cv/English/Mohamed-Ben-Naima-CV-EN.pdf"><img src="assets/btn-cv.svg" height="48" alt="Download CV" /></a>
 </p>
 
 <p align="center">
-  <sub>📍 <b>Mahdia, Tunisia</b> &nbsp;·&nbsp; 🎓 <b>ESPRIM — Cybersecurity &amp; Cloud</b> &nbsp;·&nbsp; 🏭 <b>Building Alfa ERP, Polymaille ERP &amp; MedLink</b> &nbsp;·&nbsp; 🎯 <b>Open to a PFE internship</b></sub>
+  <sub>📍 <b>Mahdia, Tunisia</b> &nbsp;·&nbsp; 🎓 <b>ESPRIM — Cybersecurity &amp; Cloud</b> &nbsp;·&nbsp; 🏭 <b>Co-developing Alfa ERP</b> &nbsp;·&nbsp; 🎯 <b>Open to a 4–6 month PFE from January 2027</b></sub>
 </p>
 
-<p align="center"><img src="assets/ticker.svg" width="100%" alt="Secure the stack · Ship the vision · Full-stack · Cloud · Cybersecurity · CTFs · Hackathons · Communities · Based in Mahdia · Building globally" /></p>
+<p align="center"><img src="assets/ticker.svg" width="100%" alt="Secure the stack · Ship the vision · Cybersecurity · Cloud · DevSecOps · Identity · Networks · SOC · CTFs · Hackathons · Based in Mahdia, Tunisia · Open to a PFE from January 2027" /></p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
@@ -32,16 +33,16 @@
 player:      Mohamed Ben Naima
 class:       Sec-Dev            # builds it, then tries to break it
 base:        Mahdia, Tunisia
-school:      ESPRIM Monastir — Cybersecurity & Cloud engineering (top of class)
+school:      ESPRIM Monastir — Cybersecurity & Cloud engineering, graduating June 2027 (first in class)
 languages:   [Arabic, French, English, German]
-main_quest:  PFE internship — end-of-cycle engineering project
+main_quest:  PFE internship, 4–6 months from January 2027 — DevSecOps, IAM, cloud or LLM security
 guilds:
   - Hunters Club      # co-founder, 20+ members, CTFs across Tunisia
   - DevTalents        # led the Cyber & Cloud committee, 30+ members
 certs:       [CLLMSP, CRTOM, "CCNA 200-301 (in progress)", "Building AI Agents", n8n]
 playstyle:
-  - Ship real products for real businesses (ERP, e-commerce, trading)
-  - Harden what ships: firewalls, VLANs, IAM, observability
+  - Ship real products for real businesses (ERP, healthcare, e-commerce)
+  - Harden what ships: IAM, pipelines, firewalls, VLANs, a SOC that watches
   - Farm XP in CTFs and hackathons
 party:       open to collaborations & CTF teammates
 ```
@@ -54,7 +55,7 @@ party:       open to collaborations & CTF teammates
 
 <p align="center"><img src="assets/h-quests.svg" width="70%" alt="Stage 02 · Experience" /></p>
 
-<p align="center"><img src="assets/quest-log.svg" width="100%" alt="Quest log — Jul–Sep 2026: Software Engineering Intern, Polymaille (delivered the Microtiss Confect ERP) · Mar 2024–Aug 2025: Full-Stack / Backend / Mobile Developer, Alfa Computers (The Hive, MERN e-commerce, IoT team lead) · 2024–now: Engineering degree, ESPRIM Monastir · 2021–2024: BSc Software Engineering, ISIMa Mahdia, highest honours" /></p>
+<p align="center"><img src="assets/quest-log.svg" width="100%" alt="Quest log — Aug 2026–now: Freelance developer, Alfa ERP, Alfa Computers &amp; Consulting · Jul–Sep 2026: Software engineering intern, Polymaille (main contributor to Microtiss Confect ERP, owner of Stock and Sales) · 2024–June 2027: Engineering degree in cybersecurity &amp; cloud, ESPRIM Monastir, first in class · Mar 2024–Aug 2025: three internships at Alfa Computers (Hermes, SafeNest, Tea &amp; Hive) · 2021–2024: Bachelor's in software engineering, ISIMa Mahdia, highest honours" /></p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
@@ -62,10 +63,14 @@ party:       open to collaborations & CTF teammates
 
 <p align="center"><img src="assets/h-projects.svg" width="70%" alt="Stage 03 · Featured Work" /></p>
 
-<p align="center"><img src="assets/level-select.svg" width="100%" alt="Level select — main quests: Polymaille ERP (Spring Modulith, deploying) · Alfa ERP (.NET 9, AI proposes, accountant approves) · MedLink (Spring Boot + Keycloak auth hardening) · Hermes (live e-commerce, 63 endpoints, 101 tests). Side levels: Secured Banking Infrastructure (nominee) · Jenkins CI/CD pipeline" /></p>
+<p align="center"><img src="assets/level-select.svg" width="100%" alt="Level select — MedLink (healthcare portal login, Keycloak backend-for-frontend, live) · Hermes (MERN store built alone, then a 14-stage DevSecOps pipeline) · Alfa ERP (.NET 10, MCP server: AI proposes, the accountant approves) · Microtiss ERP (Spring Modulith, Stock and Sales, OWASP review of 575 endpoints) · Sentinel (GNS3 bank network, pfSense, Wazuh SOC) · Data Center Casablanca (Tier III design, 32-node lab)" /></p>
 
 <p align="center">
-  <sub>Most of this work is private while it ships — check my pinned repos for what's public. 🍳</sub>
+  <sub>Most of this code is private (clients and coursework). Each project has a page with its architecture, screenshots and exactly what I built: <a href="https://mohamed-ben-naima.netlify.app/projects/"><b>all projects</b></a>. 🍳</sub>
+</p>
+
+<p align="center">
+  <sub>📝 Writeups: <a href="https://mohamed-ben-naima.netlify.app/writeups/silent-siem/">Why our SIEM showed nothing</a> &nbsp;·&nbsp; <a href="https://mohamed-ben-naima.netlify.app/writeups/tokens-out-of-the-browser/">Keeping tokens out of the browser (MedLink)</a></sub>
 </p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
@@ -74,7 +79,7 @@ party:       open to collaborations & CTF teammates
 
 <p align="center"><img src="assets/h-stack.svg" width="70%" alt="Stage 04 · Tech Arsenal" /></p>
 
-<p align="center"><img src="assets/inventory.svg" width="100%" alt="Tech arsenal — Languages: Python, JavaScript, TypeScript, Java, PHP, SQL · Frontend: Angular, React, React Native, Tailwind, HTML/CSS · Backend: FastAPI, Node.js, Express, Spring Boot, Symfony, Swagger · Databases: MongoDB, PostgreSQL, MySQL, Oracle · Tools: Git, Postman, Jira, n8n · Security: JWT, OAuth2, RBAC, Keycloak, Wazuh, Kali · DevSecOps &amp; Cloud: Jenkins, GitHub Actions, Docker, Kubernetes, Terraform, Trivy · Network &amp; OS: Cisco, pfSense, Wireshark, VLANs, Ubuntu, Windows Server · Observability: Grafana, Prometheus, Loki, Kafka" /></p>
+<p align="center"><img src="assets/inventory.svg" width="100%" alt="Tech arsenal — Languages: Python, JavaScript, TypeScript, Java, PHP, SQL · Frontend: Angular, React, React Native, Tailwind, HTML/CSS · Backend: FastAPI, Node.js, Express, Spring Boot, Symfony, Swagger · Databases: MongoDB, PostgreSQL, MySQL, Oracle · Tools: Git, Postman, Jira, n8n · Security: JWT, OAuth2, RBAC, Keycloak, OWASP ZAP, Kali · DevSecOps &amp; Cloud: Jenkins, GitHub Actions, Docker, Kubernetes, SonarQube, Trivy · Network &amp; OS: Cisco, pfSense, Wireshark, VLANs, Ubuntu, GNS3 · Observability: Grafana, Prometheus, Loki, Wazuh" /></p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
@@ -82,7 +87,7 @@ party:       open to collaborations & CTF teammates
 
 <p align="center"><img src="assets/h-trophies.svg" width="70%" alt="Stage 05 · Achievements" /></p>
 
-<p align="center"><img src="assets/achievements.svg" width="100%" alt="Achievements — Projects Ball nominee (Secured Banking Infrastructure) · 2nd &amp; 4th place, Polytech Sousse CTF with Hunters Club · 2nd place, Clean &amp; Green hackathon 2025 · Co-founded Hunters Club · Highest honours at ISIMa, top of class at ESPRIM · CLLMSP &amp; CRTOM certified, CCNA in progress" /></p>
+<p align="center"><img src="assets/achievements.svg" width="100%" alt="Achievements — 2nd place, ESPRIT Projects Ball 2025 (MiraviaSpace), nominated again in 2026 · 2nd &amp; 4th place, Polytech Sousse CTF with Hunters Club · 2nd place, Insight CyberSecurity Hackathon 2025 and Clean &amp; Green Hackathon 2025 · Co-founded Hunters Club · Highest honours at ISIMa, first in class at ESPRIM · CRTOM &amp; CLLMSP certified (Red Team Leaders), CCNA in progress" /></p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
@@ -131,7 +136,7 @@ party:       open to collaborations & CTF teammates
 <p align="center">
   <a href="https://mohamed-ben-naima.netlify.app/"><img src="assets/btn-portfolio.svg" height="44" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/mohamed-ben-naima"><img src="assets/btn-linkedin.svg" height="44" alt="LinkedIn" /></a>
-  <a href="https://raw.githubusercontent.com/{{OWNER}}/{{REPO}}/main/cv.pdf"><img src="assets/btn-cv.svg" height="44" alt="Download CV" /></a>
+  <a href="https://mohamed-ben-naima.netlify.app/assets/cv/English/Mohamed-Ben-Naima-CV-EN.pdf"><img src="assets/btn-cv.svg" height="44" alt="Download CV" /></a>
   <br/>
   <a href="mailto:Medbennaima2021@gmail.com"><img src="assets/btn-email.svg" height="44" alt="Email" /></a>
   <a href="https://github.com/{{OWNER}}"><img src="assets/btn-github.svg" height="44" alt="GitHub" /></a>
@@ -143,5 +148,5 @@ party:       open to collaborations & CTF teammates
 </p>
 
 <p align="center">
-  <sub>Open to a PFE internship, collaborations and CTF partners — in Tunisia and beyond. ⚡</sub>
+  <sub>Open to a PFE from January 2027, collaborations and CTF partners — in Tunisia and beyond. Fastest reply: the <a href="https://mohamed-ben-naima.netlify.app/#contact">contact form</a>. ⚡</sub>
 </p>
