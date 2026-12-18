@@ -113,13 +113,11 @@ party:       open to collaborations & CTF teammates
   </picture>
 </p>
 
-<details>
-<summary><b>🐍 Insert another coin</b> — 2-player mode: the snake</summary>
-<br/>
+<p align="center"><sub>🐍 <b>Insert another coin</b> — 2-player mode: the snake</sub></p>
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/{{OWNER}}/{{REPO}}/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Snake eating my contributions" />
 </p>
-</details>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 

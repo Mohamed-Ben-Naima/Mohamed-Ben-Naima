@@ -22,7 +22,7 @@ jobs:
       actions: write
     env:
       SNAKE_COLOR: "%23d4af37"
-      GRID_DOTS: "%230b0716,%2315132e,%23221f4e,%236d53c8,%23d4af37"
+      GRID_DOTS: "%231b1830,%233a3270,%235846a8,%238a6ff0,%23c9b8ff"
     steps:
       # Runs first: the snake step below runs in Docker as root, and a
       # root-owned dist/ would stop this (non-root) action writing to it.
