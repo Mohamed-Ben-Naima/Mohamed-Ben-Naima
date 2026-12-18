@@ -33,15 +33,15 @@
 player:      Mohamed Ben Naima
 class:       Sec-Dev            # builds it, then tries to break it
 base:        Mahdia, Tunisia
-school:      ESPRIM Monastir — Cybersecurity & Cloud engineering, graduating June 2027 (first in class)
+school:      ESPRIM Monastir — Cybersecurity & Cloud engineering, graduating June 2027
 languages:   [Arabic, French, English, German]
 main_quest:  PFE internship, 4–6 months from January 2027 — DevSecOps, IAM, cloud or LLM security
 guilds:
   - Hunters Club      # co-founder, 20+ members, CTFs across Tunisia
   - DevTalents        # led the Cyber & Cloud committee, 30+ members
-certs:       [CLLMSP, CRTOM, "CCNA 200-301 (in progress)", "Building AI Agents", n8n]
+certs:       [CLLMSP, CRTOM, "3 NVIDIA AI certificates", "CCNA 200-301 (in progress)"]
 playstyle:
-  - Ship real products for real businesses (ERP, healthcare, e-commerce)
+  - Build things people can use (ERP, healthcare portal, e-commerce)
   - Harden what ships: IAM, pipelines, firewalls, VLANs, a SOC that watches
   - Farm XP in CTFs and hackathons
 party:       open to collaborations & CTF teammates
@@ -55,7 +55,7 @@ party:       open to collaborations & CTF teammates
 
 <p align="center"><img src="assets/h-quests.svg" width="70%" alt="Stage 02 · Experience" /></p>
 
-<p align="center"><img src="assets/quest-log.svg" width="100%" alt="Quest log — Aug 2026–now: Freelance developer, Alfa ERP, Alfa Computers &amp; Consulting · Jul–Sep 2026: Software engineering intern, Polymaille (main contributor to Microtiss Confect ERP, owner of Stock and Sales) · 2024–June 2027: Engineering degree in cybersecurity &amp; cloud, ESPRIM Monastir, first in class · Mar 2024–Aug 2025: three internships at Alfa Computers (Hermes, SafeNest, Tea &amp; Hive) · 2021–2024: Bachelor's in software engineering, ISIMa Mahdia, highest honours" /></p>
+<p align="center"><img src="assets/quest-log.svg" width="100%" alt="Quest log — Aug 2026–now: Freelance developer, Alfa ERP, Alfa Computers &amp; Consulting · Jul–Sep 2026: Software engineering intern, Polymaille (Microtiss Confect ERP, owner of the Stock and Sales modules) · 2024–June 2027: Engineering degree in cybersecurity &amp; cloud, ESPRIM Monastir · Mar 2024–Aug 2025: three internships at Alfa Computers (Hermes, SafeNest, Tea &amp; Hive) · 2021–2024: Bachelor's in software engineering, ISIMa Mahdia, highest honours" /></p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
@@ -63,7 +63,7 @@ party:       open to collaborations & CTF teammates
 
 <p align="center"><img src="assets/h-projects.svg" width="70%" alt="Stage 03 · Featured Work" /></p>
 
-<p align="center"><img src="assets/level-select.svg" width="100%" alt="Level select — MedLink (healthcare portal login, Keycloak backend-for-frontend, live) · Hermes (MERN store built alone, then a 14-stage DevSecOps pipeline) · Alfa ERP (.NET 10, MCP server: AI proposes, the accountant approves) · Microtiss ERP (Spring Modulith, Stock and Sales, OWASP review of 575 endpoints) · Sentinel (GNS3 bank network, pfSense, Wazuh SOC) · Data Center Casablanca (Tier III design, 32-node lab)" /></p>
+<p align="center"><img src="assets/level-select.svg" width="100%" alt="Level select — MedLink (healthcare portal login, Keycloak backend-for-frontend, academic project) · Hermes (MERN store built alone, then a 14-stage DevSecOps pipeline) · Alfa ERP (.NET 10, MCP server: AI proposes, the accountant approves) · Microtiss ERP (Spring Modulith, Stock and Sales modules, deployed on Windows Server) · Sentinel (GNS3 bank network, pfSense, Wazuh SOC) · Data Center Casablanca (Tier III design, 32-node lab)" /></p>
 
 <p align="center">
   <sub>Most of this code is private (clients and coursework). Each project has a page with its architecture, screenshots and exactly what I built: <a href="https://mohamed-ben-naima.netlify.app/projects/"><b>all projects</b></a>. 🍳</sub>
@@ -87,7 +87,7 @@ party:       open to collaborations & CTF teammates
 
 <p align="center"><img src="assets/h-trophies.svg" width="70%" alt="Stage 05 · Achievements" /></p>
 
-<p align="center"><img src="assets/achievements.svg" width="100%" alt="Achievements — 2nd place, ESPRIT Projects Ball 2025 (MiraviaSpace), nominated again in 2026 · 2nd &amp; 4th place, Polytech Sousse CTF with Hunters Club · 2nd place, Insight CyberSecurity Hackathon 2025 and Clean &amp; Green Hackathon 2025 · Co-founded Hunters Club · Highest honours at ISIMa, first in class at ESPRIM · CRTOM &amp; CLLMSP certified (Red Team Leaders), CCNA in progress" /></p>
+<p align="center"><img src="assets/achievements.svg" width="100%" alt="Achievements — 2nd place, ESPRIT Projects Ball 2025 (MiraviaSpace), nominated again in 2026 · 4th place, Polytech Sousse CTF with Hunters Club (the club's other team finished 2nd) · 2nd place, Insight CyberSecurity Hackathon 2025 and Clean &amp; Green Hackathon 2025 · Co-founded Hunters Club · Highest honours at ISIMa · CRTOM &amp; CLLMSP certified (Red Team Leaders), CCNA in progress" /></p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 

@@ -77,11 +77,11 @@ ATTRIBUTES = [  # label, 0-100, rank
 
 QUESTS = [  # when, role, where, line, current?
     ("AUG 2026 → NOW", "Freelance Developer · Alfa ERP", "Alfa Computers & Consulting · Mahdia",
-     "Co-developing a .NET 10 accounting suite sold in five countries: the MCP server for AI agents, signed backups, module-level access rights.", True),
+     "Co-developing a .NET 10 accounting suite, in development: the MCP server for AI agents, signed backups, module-level access rights.", True),
     ("JUL – SEP 2026", "Software Engineering Intern", "Polymaille (garment maker) · Ksar Hellal",
-     "Main contributor to Microtiss Confect ERP: owned the Stock and Sales modules and reviewed all 575 endpoints against the OWASP Top 10.", False),
+     "Microtiss Confect ERP, team of two: owned the Stock and Sales modules, then deployed it with my teammate on Windows Server.", False),
     ("2024 – JUN 2027", "Engineering Degree · Cybersecurity & Cloud", "ESPRIM · Monastir (ESPRIT group)",
-     "First in my class. Network and cloud security, DevSecOps, pentesting, ISO 27001. Team projects: MedLink, Sentinel, Data Center Casablanca.", False),
+     "Network and cloud security, DevSecOps, pentesting, ISO 27001. Team projects: MedLink, Sentinel, Data Center Casablanca.", False),
     ("MAR 2024 – AUG 2025", "Full-Stack, Mobile & Backend Intern", "Alfa Computers · Mahdia · 3 internships",
      "Hermes, my bachelor's final project, built alone (2024); SafeNest, leading a team of three (2024); the Tea & Hive backend (2025).", False),
     ("2021 – 2024", "Bachelor's · Software Engineering", "ISIMa · Mahdia",
@@ -91,27 +91,27 @@ QUESTS = [  # when, role, where, line, current?
 PROJECTS = [  # title, world, icon, description, tech, badge, status — main quests first
     ("MedLink", "WORLD 1-1", "medkit",
      "Problem: patient data behind weak logins. Built: the login, a backend-for-frontend "
-     "with staff MFA and lockout. Impact: live at three clinics, no token in the browser.",
-     ["Spring Boot", "Keycloak", "React", "PostgreSQL"], "★ IDENTITY", "LIVE"),
+     "with staff MFA and lockout. Impact: no token in the browser. ESPRIM team project.",
+     ["Spring Boot", "Keycloak", "React", "PostgreSQL"], "★ IDENTITY", "ONLINE"),
     ("Hermes", "WORLD 1-2", "cart",
-     "Built alone in 2024: a MERN store with 60+ endpoints and 101 tests. Then a 14-stage "
+     "Built alone in 2024: a MERN store with 60+ endpoints. Then a 14-stage "
      "DevSecOps pipeline with two teammates; I owned the delivery stages.",
      ["Jenkins", "Trivy", "Kubernetes", "SonarQube"], "★ DEVSECOPS", "LIVE"),
     ("Alfa ERP", "WORLD 1-3", "ledger",
      "Problem: AI help without losing control of the books. Built: the MCP server. Impact: "
      "agents propose entries, an accountant approves every one.",
-     [".NET 10", "WPF", "PostgreSQL", "MCP"], "★ AI × HUMAN", "LIVE"),
+     [".NET 10", "WPF", "PostgreSQL", "MCP"], "★ AI × HUMAN", "IN DEV"),
     ("Microtiss ERP", "WORLD 1-4", "factory",
      "Problem: a garment maker ran purchasing, stock and sales on scattered files. Built: "
-     "Stock & Sales, plus an OWASP Top 10 review of 575 endpoints.",
-     ["Spring Modulith", "Angular", "Keycloak", "MySQL"], "★ INTERNSHIP", "DEPLOYING"),
+     "the Stock and Sales modules. Deployed with my teammate on Windows Server.",
+     ["Spring Modulith", "Angular", "Keycloak", "MySQL"], "★ INTERNSHIP", "DEPLOYED"),
     ("Sentinel", "WORLD 2-1", "bank",
      "A banking platform on a segmented network. Built: the whole GNS3 infrastructure, two "
      "pfSense firewalls, four VLAN zones and the Wazuh SOC. Team of five.",
      ["pfSense", "Wazuh", "GNS3", "Grafana"], "★ SOC", "CLEARED"),
     ("Data Center", "WORLD 2-2", "server",
      "A Tier III campus in Casablanca: a 32-node network lab, a pfSense HA pair and configs "
-     "generated from one inventory. 113 of the team's 117 commits are mine.",
+     "generated from one inventory. ESPRIM team project.",
      ["Cisco IOS", "pfSense", "Python", "Grafana"], None, "CLEARED"),
 ]
 
@@ -137,10 +137,10 @@ INVENTORY = [  # column, category, [(label, simple-icon slug or monogram)]
 
 ACHIEVEMENTS = [  # icon, title, subtitle, points
     ("trophy", "Projects Ball · 2nd", "MiraviaSpace 2025 · nominated in 2026", "100G"),
-    ("medal", "CTF Podium · 2nd & 4th", "Polytech Sousse CTF with Hunters Club", "90G"),
+    ("medal", "CTF · 4th place", "Polytech Sousse CTF with Hunters Club", "90G"),
     ("star", "Hackathons · 2nd × 2", "Insight CyberSecurity & Clean & Green 2025", "80G"),
     ("crown", "Guild Founder", "Co-founded Hunters Club, 20+ CTF players", "75G"),
-    ("cap", "Highest Honours", "BSc at ISIMa · first in class at ESPRIM", "120G"),
+    ("cap", "Highest Honours", "BSc in software engineering, ISIMa", "120G"),
     ("shield", "Certified · CRTOM & CLLMSP", "Red Team Leaders · CCNA in progress", "60G"),
 ]
 
