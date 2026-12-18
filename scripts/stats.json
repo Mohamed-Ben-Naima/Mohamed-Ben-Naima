@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-17",
- "contributions": 705,
- "commits": 607,
+ "updated": "2026-12-18",
+ "contributions": 707,
+ "commits": 609,
  "prs": 56,
  "issues": 15,
  "repos": 24,
  "stars": 6,
- "followers": 15,
+ "followers": 16,
  "current_streak": 1,
  "longest_streak": 14,
  "weeks": [
@@ -62,12 +62,12 @@
   73,
   4,
   33,
-  10
+  12
  ],
  "languages": [
   [
    "HTML",
-   55.1
+   55.3
   ],
   [
    "Python",
@@ -75,11 +75,11 @@
   ],
   [
    "CSS",
-   15.7
+   15.6
   ],
   [
    "Twig",
-   7.2
+   7.1
   ],
   [
    "JavaScript",
