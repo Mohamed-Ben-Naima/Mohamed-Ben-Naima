@@ -66,15 +66,25 @@ party:       open to collaborations & CTF teammates
 <p align="center"><img src="assets/level-select.svg" width="100%" alt="Level select — MedLink (healthcare portal login, Keycloak backend-for-frontend, academic project) · Hermes (MERN store built alone, then a 14-stage DevSecOps pipeline in a team of three) · Alfa ERP (.NET 10, in development, MCP server: AI proposes, the accountant approves) · Microtiss ERP (Spring Modulith, Stock and Sales modules, deployed on Windows Server) · Sentinel (GNS3 bank network, pfSense, Wazuh SOC) · Data Center Casablanca (Tier III design, 32-node lab)" /></p>
 
 <p align="center">
-  <sub>Most of this code is private (clients and coursework). Each project has a page with its architecture, screenshots and exactly what I built: <a href="https://mohamed-ben-naima.netlify.app/projects/"><b>all projects</b></a>. 🍳</sub>
+  Most of this code is private because it is company work or coursework.<br/>
+  <a href="https://mohamed-ben-naima.netlify.app/projects/"><b>Each project has its own page</b></a> with the architecture, screenshots and the parts I built.
 </p>
 
-<p align="center">
-  <sub>🧩 Smaller builds with public code: <a href="https://mohamed-ben-naima.netlify.app/projects/aurum/">Aurum</a>, an encrypted offline money ledger &nbsp;·&nbsp; <a href="https://mohamed-ben-naima.netlify.app/projects/hq/">HQ</a>, 33 AI agents behind an approval inbox &nbsp;·&nbsp; <a href="https://mohamed-ben-naima.netlify.app/projects/green-cloud/">Green Cloud</a>, two AWS designs priced in euros and CO2 (team project)</sub>
-</p>
+<h3 align="center">Smaller builds, public code</h3>
+
+<table align="center">
+  <tr>
+    <td width="33%" valign="top"><a href="https://mohamed-ben-naima.netlify.app/projects/aurum/"><b>Aurum</b></a><br/>An encrypted money ledger that works offline</td>
+    <td width="33%" valign="top"><a href="https://mohamed-ben-naima.netlify.app/projects/hq/"><b>HQ</b></a><br/>33 AI agents behind an approval inbox</td>
+    <td width="33%" valign="top"><a href="https://mohamed-ben-naima.netlify.app/projects/green-cloud/"><b>Green Cloud</b></a><br/>Two AWS designs priced in euros and CO2 (team project)</td>
+  </tr>
+</table>
+
+<h3 align="center">Writeups</h3>
 
 <p align="center">
-  <sub>📝 Writeups: <a href="https://mohamed-ben-naima.netlify.app/writeups/silent-siem/">Why our SIEM showed nothing</a> &nbsp;·&nbsp; <a href="https://mohamed-ben-naima.netlify.app/writeups/tokens-out-of-the-browser/">Keeping tokens out of the browser (MedLink)</a></sub>
+  <a href="https://mohamed-ben-naima.netlify.app/writeups/silent-siem/">Why our SIEM showed nothing</a><br/>
+  <a href="https://mohamed-ben-naima.netlify.app/writeups/tokens-out-of-the-browser/">Keeping tokens out of the browser (MedLink)</a>
 </p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
