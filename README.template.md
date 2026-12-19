@@ -66,25 +66,22 @@ party:       open to collaborations & CTF teammates
 <p align="center"><img src="assets/level-select.svg" width="100%" alt="Level select — MedLink (healthcare portal login, Keycloak backend-for-frontend, academic project) · Hermes (MERN store built alone, then a 14-stage DevSecOps pipeline in a team of three) · Alfa ERP (.NET 10, in development, MCP server: AI proposes, the accountant approves) · Microtiss ERP (Spring Modulith, Stock and Sales modules, deployed on Windows Server) · Sentinel (GNS3 bank network, pfSense, Wazuh SOC) · Data Center Casablanca (Tier III design, 32-node lab)" /></p>
 
 <p align="center">
-  Most of this code is private because it is company work or coursework.<br/>
-  <a href="https://mohamed-ben-naima.netlify.app/projects/"><b>Each project has its own page</b></a> with the architecture, screenshots and the parts I built.
+  <a href="https://mohamed-ben-naima.netlify.app/projects/"><img src="assets/all-levels.svg" width="676" alt="All projects: most of this code is private because it is company work or coursework. Each project has its own page with the architecture, screenshots and the parts I built." /></a>
 </p>
 
-<h3 align="center">Smaller builds, public code</h3>
-
-<table align="center">
-  <tr>
-    <td width="33%" valign="top"><a href="https://mohamed-ben-naima.netlify.app/projects/aurum/"><b>Aurum</b></a><br/>An encrypted money ledger that works offline</td>
-    <td width="33%" valign="top"><a href="https://mohamed-ben-naima.netlify.app/projects/hq/"><b>HQ</b></a><br/>33 AI agents behind an approval inbox</td>
-    <td width="33%" valign="top"><a href="https://mohamed-ben-naima.netlify.app/projects/green-cloud/"><b>Green Cloud</b></a><br/>Two AWS designs priced in euros and CO2 (team project)</td>
-  </tr>
-</table>
-
-<h3 align="center">Writeups</h3>
+<p align="center"><img src="assets/sub-bonus.svg" width="340" alt="Bonus levels: smaller builds with public code" /></p>
 
 <p align="center">
-  <a href="https://mohamed-ben-naima.netlify.app/writeups/silent-siem/">Why our SIEM showed nothing</a><br/>
-  <a href="https://mohamed-ben-naima.netlify.app/writeups/tokens-out-of-the-browser/">Keeping tokens out of the browser (MedLink)</a>
+  <a href="https://mohamed-ben-naima.netlify.app/projects/aurum/"><img src="assets/bonus-aurum.svg" width="222" alt="Aurum: an encrypted money ledger that works offline" /></a>
+  <a href="https://mohamed-ben-naima.netlify.app/projects/hq/"><img src="assets/bonus-hq.svg" width="222" alt="HQ: 33 AI agents behind an approval inbox" /></a>
+  <a href="https://mohamed-ben-naima.netlify.app/projects/green-cloud/"><img src="assets/bonus-green-cloud.svg" width="222" alt="Green Cloud: two AWS designs priced in euros and CO2 (team project)" /></a>
+</p>
+
+<p align="center"><img src="assets/sub-logs.svg" width="340" alt="Writeups" /></p>
+
+<p align="center">
+  <a href="https://mohamed-ben-naima.netlify.app/writeups/silent-siem/"><img src="assets/log-siem.svg" width="336" alt="Writeup: Why our SIEM showed nothing" /></a>
+  <a href="https://mohamed-ben-naima.netlify.app/writeups/tokens-out-of-the-browser/"><img src="assets/log-tokens.svg" width="336" alt="Writeup: Keeping tokens out of the browser (MedLink)" /></a>
 </p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>

@@ -136,6 +136,25 @@ INVENTORY = [  # column, category, [(label, simple-icon slug or monogram)]
                           ("Wazuh", "=WZH"), ("Zabbix", "=ZBX")]),
 ]
 
+DIALOG = ("Most of this code is private because it is company work or coursework. Each project "
+          "has its own page with the architecture, screenshots and the parts I built.")
+
+BONUS = [  # file, label, icon, title, line
+    ("bonus-aurum", "BONUS 1", "coin", "Aurum", "An encrypted money ledger that works offline"),
+    ("bonus-hq", "BONUS 2", "invader_b", "HQ", "33 AI agents behind an approval inbox"),
+    ("bonus-green-cloud", "BONUS 3", "cloud", "Green Cloud", "Two AWS designs priced in euros and CO2 (team project)"),
+]
+
+LOGS = [  # file, label, icon, title
+    ("log-siem", "WRITEUP 1", "ghost", "Why our SIEM showed nothing"),
+    ("log-tokens", "WRITEUP 2", "key", "Keeping tokens out of the browser (MedLink)"),
+]
+
+SUBHEADS = {  # file: title
+    "sub-bonus": "BONUS LEVELS · PUBLIC CODE",
+    "sub-logs": "SECRET SCROLLS · WRITEUPS",
+}
+
 ACHIEVEMENTS = [  # icon, title, subtitle, points
     ("trophy", "Projects Ball · 2nd", "MiraviaSpace 2025 · nominated in 2026", "100G"),
     ("medal", "CTF · 4th place", "Polytech Sousse CTF with Hunters Club", "90G"),
@@ -221,6 +240,10 @@ SPRITES = {
               ".XXXXXXX.", "..XXXXX..", "..XXXXX..", "..XXXXX.."],
     "coin": ["..XXXX..", ".XXXXXX.", "XXX..XXX", "XX.XX.XX", "XX.XX.XX", "XXX..XXX",
              ".XXXXXX.", "..XXXX.."],
+    "cloud": [".........", "...XXX...", "..XXXXX..", ".XXXXXXX.", "XXXXXXXXX",
+              "XXXXXXXXX", ".XXXXXXX.", ".........", "........."],
+    "key": [".........", ".XXX.....", "XX.XX....", "X...XXXXX", "X...XXXXX",
+            "XX.XX.X.X", ".XXX..X.X", ".........", "........."],
     # Player sprite: h hood, H hood light, k shadow, e eyes, g gold, l laptop, L screen
     "hero": [".....hhhhhh.....", "...hhHHHHHHhh...", "..hHHHHHHHHHHh..",
              ".hHHHkkkkkkHHHh.", ".hHHkkkkkkkkHHh.", ".hHHkkekkekkHHh.",
@@ -672,6 +695,74 @@ def level_select():
     write("level-select", s)
 
 
+# ── Under the level select: dialog box, bonus levels, writeups ────────────
+def cta(svg, x, y, label):
+    """Blinking play arrow and label, right-aligned on x."""
+    w = measure(label, "pixel", 10)
+    svg.add(f'<path class="blink" d="M{x - w - 16:g} {y - 10}l10 5l-10 5z" fill="{GOLD_HI}"/>')
+    svg.add(svg.text(x, y, label, size=10, fill=GOLD, anchor="end"))
+
+
+def notched(svg, w, h, c=14):
+    d = f"M{2 + c} 2h{w - 4 - 2 * c}l{c} {c}v{h - 4 - 2 * c}l-{c} {c}h-{w - 4 - 2 * c}l-{c} -{c}v-{h - 4 - 2 * c}z"
+    svg.add(f'<path d="{d}" fill="url(#screen)" stroke="url(#trim)" stroke-width="2"/><path d="{d}" fill="url(#scan)" opacity=".7"/>')
+
+
+def sprite_tile(svg, name, x, y, size=56, px=4):
+    rows = SPRITES[name]
+    svg.add(f'<rect x="{x}" y="{y}" width="{size}" height="{size}" rx="8" fill="#0b0716" stroke="{GOLD}" stroke-opacity=".5"/>')
+    svg.add(sprite(name, x + (size - len(rows[0]) * px) / 2, y + (size - len(rows) * px) / 2, px, GOLD,
+                   extra='filter="url(#softglow)"'))
+
+
+def subhead(name, title):
+    W, H = 340, 34
+    s = Svg(W, H, title.title())
+    common_defs(s)
+    s.add(s.text(W / 2, 22, title, size=10.5, fill=VIOLET_HI, anchor="middle"))
+    write(name, s)
+
+
+def dialog():
+    W, H = 680, 154
+    s = Svg(W, H, DIALOG)
+    common_defs(s)
+    notched(s, W, H)
+    sprite_tile(s, "hero", 24, 28, 76, 4)
+    s.parts[-1] = sprite("hero", 30, 34, 4, palette=HERO_PALETTE)
+    for k, line in enumerate(wrap(DIALOG, W - 148, "sans", 17.5, 500)):
+        s.add(s.text(120, 46 + k * 25, line, "sans", 17.5, LILAC))
+    cta(s, W - 26, 134, "VIEW ALL PROJECTS")
+    write("all-levels", s)
+
+
+def bonus(name, label, ico, title, line):
+    W, H = 300, 196
+    s = Svg(W, H, f"{title}: {line}")
+    common_defs(s)
+    notched(s, W, H)
+    sprite_tile(s, ico, 22, 24)
+    s.add(s.text(92, 44, label, size=10, fill=VIOLET_HI))
+    s.add(s.text(92, 72, title, "serif", 25, "url(#gold)"))
+    for k, ln in enumerate(wrap(line, W - 44, "sans", 17.5, 500)):
+        s.add(s.text(22, 112 + k * 24, ln, "sans", 17.5, LILAC))
+    cta(s, W - 22, 174, "OPEN")
+    write(name, s)
+
+
+def log(name, label, ico, title):
+    W, H = 456, 134
+    s = Svg(W, H, title)
+    common_defs(s)
+    notched(s, W, H)
+    sprite_tile(s, ico, 22, 24)
+    s.add(s.text(96, 40, label, size=10, fill=VIOLET_HI))
+    for k, ln in enumerate(wrap(title, W - 120, "sans", 19, 700)):
+        s.add(s.text(96, 68 + k * 24, ln, "sans", 19, GOLD_HI, weight=700))
+    cta(s, W - 22, 114, "READ")
+    write(name, s)
+
+
 # ── Inventory (tech stack) ────────────────────────────────────────────────
 def inventory():
     W, pad, colw = 1000, 30, 455
@@ -949,6 +1040,13 @@ if __name__ == "__main__":
     player()
     quest_log()
     level_select()
+    dialog()
+    for name, title in SUBHEADS.items():
+        subhead(name, title)
+    for b in BONUS:
+        bonus(*b)
+    for g in LOGS:
+        log(*g)
     inventory()
     achievements()
     scoreboard()
