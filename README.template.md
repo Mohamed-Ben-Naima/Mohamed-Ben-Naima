@@ -83,7 +83,7 @@ party:       open to collaborations & CTF teammates
 
 <p align="center"><img src="assets/h-stack.svg" width="70%" alt="Stage 04 · Tech Arsenal" /></p>
 
-<p align="center"><img src="assets/inventory.svg" width="100%" alt="Tech arsenal — Languages: Python, JavaScript, TypeScript, Java, PHP, SQL · Frontend: Angular, React, React Native, Tailwind, HTML/CSS · Backend: FastAPI, Node.js, Express, Spring Boot, Symfony, .NET 10 · Databases: MongoDB, PostgreSQL, MySQL, Oracle · Tools: Git, Postman, Jira, n8n · Security: Keycloak, OAuth2, TOTP MFA, OWASP ZAP, Burp Suite, Kali · DevSecOps &amp; CI/CD: Jenkins, GitHub Actions, GitLab CI, SonarQube, Trivy, CodeQL · Cloud &amp; containers: Docker, Kubernetes, Helm, OpenStack, AWS, Nexus · Network &amp; OS: Cisco, pfSense, Wireshark, VLANs, Ubuntu, GNS3 · Observability: Grafana, Prometheus, Loki, Wazuh, Zabbix" /></p>
+<p align="center"><img src="assets/inventory.svg" width="100%" alt="Tech arsenal — Languages: Python, JavaScript, TypeScript, Java, PHP, SQL · Frontend: Angular, React, React Native, Tailwind, HTML/CSS · Backend: FastAPI, Node.js, Express, Spring Boot, Symfony, .NET 10 · Databases: MongoDB, PostgreSQL, MySQL, Oracle · Tools: Git, Postman, Jira, n8n · Security: Keycloak, OAuth2, TOTP MFA, OWASP ZAP, Burp Suite, Kali · DevSecOps &amp; CI/CD: Jenkins, GitHub Actions, GitLab CI, SonarQube, Trivy, CodeQL · Cloud &amp; containers: Docker, Kubernetes, OpenStack, AWS, Nexus · Network &amp; OS: Cisco, pfSense, Wireshark, VLANs, Ubuntu, GNS3 · Observability: Grafana, Prometheus, Loki, Wazuh, Zabbix" /></p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
