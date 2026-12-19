@@ -41,7 +41,7 @@ guilds:
   - DevTalents        # led the Cyber & Cloud committee, 30+ members
 certs:       [CLLMSP, CRTOM, "3 NVIDIA AI certificates", "CCNA 200-301 (in progress)"]
 playstyle:
-  - Build things people can use (ERP, healthcare portal, e-commerce)
+  - Build real software (ERPs, a healthcare portal, e-commerce)
   - Harden what ships: IAM, pipelines, firewalls, VLANs, a SOC that watches
   - Farm XP in CTFs and hackathons
 party:       open to collaborations & CTF teammates
@@ -63,10 +63,14 @@ party:       open to collaborations & CTF teammates
 
 <p align="center"><img src="assets/h-projects.svg" width="70%" alt="Stage 03 · Featured Work" /></p>
 
-<p align="center"><img src="assets/level-select.svg" width="100%" alt="Level select — MedLink (healthcare portal login, Keycloak backend-for-frontend, academic project) · Hermes (MERN store built alone, then a 14-stage DevSecOps pipeline) · Alfa ERP (.NET 10, MCP server: AI proposes, the accountant approves) · Microtiss ERP (Spring Modulith, Stock and Sales modules, deployed on Windows Server) · Sentinel (GNS3 bank network, pfSense, Wazuh SOC) · Data Center Casablanca (Tier III design, 32-node lab)" /></p>
+<p align="center"><img src="assets/level-select.svg" width="100%" alt="Level select — MedLink (healthcare portal login, Keycloak backend-for-frontend, academic project) · Hermes (MERN store built alone, then a 14-stage DevSecOps pipeline in a team of three) · Alfa ERP (.NET 10, in development, MCP server: AI proposes, the accountant approves) · Microtiss ERP (Spring Modulith, Stock and Sales modules, deployed on Windows Server) · Sentinel (GNS3 bank network, pfSense, Wazuh SOC) · Data Center Casablanca (Tier III design, 32-node lab)" /></p>
 
 <p align="center">
   <sub>Most of this code is private (clients and coursework). Each project has a page with its architecture, screenshots and exactly what I built: <a href="https://mohamed-ben-naima.netlify.app/projects/"><b>all projects</b></a>. 🍳</sub>
+</p>
+
+<p align="center">
+  <sub>🧩 Smaller builds with public code: <a href="https://mohamed-ben-naima.netlify.app/projects/aurum/">Aurum</a>, an encrypted offline money ledger &nbsp;·&nbsp; <a href="https://mohamed-ben-naima.netlify.app/projects/hq/">HQ</a>, 33 AI agents behind an approval inbox &nbsp;·&nbsp; <a href="https://mohamed-ben-naima.netlify.app/projects/green-cloud/">Green Cloud</a>, two AWS designs priced in euros and CO2 (team project)</sub>
 </p>
 
 <p align="center">
@@ -79,7 +83,7 @@ party:       open to collaborations & CTF teammates
 
 <p align="center"><img src="assets/h-stack.svg" width="70%" alt="Stage 04 · Tech Arsenal" /></p>
 
-<p align="center"><img src="assets/inventory.svg" width="100%" alt="Tech arsenal — Languages: Python, JavaScript, TypeScript, Java, PHP, SQL · Frontend: Angular, React, React Native, Tailwind, HTML/CSS · Backend: FastAPI, Node.js, Express, Spring Boot, Symfony, Swagger · Databases: MongoDB, PostgreSQL, MySQL, Oracle · Tools: Git, Postman, Jira, n8n · Security: JWT, OAuth2, RBAC, Keycloak, OWASP ZAP, Kali · DevSecOps &amp; Cloud: Jenkins, GitHub Actions, Docker, Kubernetes, SonarQube, Trivy · Network &amp; OS: Cisco, pfSense, Wireshark, VLANs, Ubuntu, GNS3 · Observability: Grafana, Prometheus, Loki, Wazuh" /></p>
+<p align="center"><img src="assets/inventory.svg" width="100%" alt="Tech arsenal — Languages: Python, JavaScript, TypeScript, Java, PHP, SQL · Frontend: Angular, React, React Native, Tailwind, HTML/CSS · Backend: FastAPI, Node.js, Express, Spring Boot, Symfony, .NET 10 · Databases: MongoDB, PostgreSQL, MySQL, Oracle · Tools: Git, Postman, Jira, n8n · Security: Keycloak, OAuth2, TOTP MFA, OWASP ZAP, Burp Suite, Kali · DevSecOps &amp; CI/CD: Jenkins, GitHub Actions, GitLab CI, SonarQube, Trivy, CodeQL · Cloud &amp; containers: Docker, Kubernetes, Helm, OpenStack, AWS, Nexus · Network &amp; OS: Cisco, pfSense, Wireshark, VLANs, Ubuntu, GNS3 · Observability: Grafana, Prometheus, Loki, Wazuh, Zabbix" /></p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 

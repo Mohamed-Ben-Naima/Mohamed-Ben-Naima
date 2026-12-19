@@ -90,20 +90,20 @@ QUESTS = [  # when, role, where, line, current?
 
 PROJECTS = [  # title, world, icon, description, tech, badge, status — main quests first
     ("MedLink", "WORLD 1-1", "medkit",
-     "Problem: patient data behind weak logins. Built: the login, a backend-for-frontend "
-     "with staff MFA and lockout. Impact: no token in the browser. ESPRIM team project.",
-     ["Spring Boot", "Keycloak", "React", "PostgreSQL"], "★ IDENTITY", "ONLINE"),
+     "An academic healthcare portal, team of six. I own the login: a backend-for-frontend "
+     "with staff MFA and lockout, so the browser never holds a token.",
+     ["Spring Boot", "Keycloak", "React", "PostgreSQL"], "★ IDENTITY", "ACADEMIC"),
     ("Hermes", "WORLD 1-2", "cart",
      "Built alone in 2024: a MERN store with 60+ endpoints. Then a 14-stage "
      "DevSecOps pipeline with two teammates; I owned the delivery stages.",
      ["Jenkins", "Trivy", "Kubernetes", "SonarQube"], "★ DEVSECOPS", "LIVE"),
     ("Alfa ERP", "WORLD 1-3", "ledger",
-     "Problem: AI help without losing control of the books. Built: the MCP server. Impact: "
+     "A .NET 10 accounting suite, in development, team of two. I built its MCP server: AI "
      "agents propose entries, an accountant approves every one.",
      [".NET 10", "WPF", "PostgreSQL", "MCP"], "★ AI × HUMAN", "IN DEV"),
     ("Microtiss ERP", "WORLD 1-4", "factory",
-     "Problem: a garment maker ran purchasing, stock and sales on scattered files. Built: "
-     "the Stock and Sales modules. Deployed with my teammate on Windows Server.",
+     "One ERP for a garment maker's purchasing, stock, production and sales. Team of two: I "
+     "owned Stock and Sales, and we deployed it on Windows Server.",
      ["Spring Modulith", "Angular", "Keycloak", "MySQL"], "★ INTERNSHIP", "DEPLOYED"),
     ("Sentinel", "WORLD 2-1", "bank",
      "A banking platform on a segmented network. Built: the whole GNS3 infrastructure, two "
@@ -121,18 +121,20 @@ INVENTORY = [  # column, category, [(label, simple-icon slug or monogram)]
     (0, "FRONTEND", [("Angular", "angular"), ("React", "react"), ("React Native", "react"),
                      ("Tailwind", "tailwindcss"), ("HTML/CSS", "html5")]),
     (0, "BACKEND & APIS", [("FastAPI", "fastapi"), ("Node.js", "nodedotjs"), ("Express", "express"),
-                           ("Spring Boot", "springboot"), ("Symfony", "symfony"), ("Swagger", "swagger")]),
+                           ("Spring Boot", "springboot"), ("Symfony", "symfony"), (".NET 10", "dotnet")]),
     (0, "DATABASES", [("MongoDB", "mongodb"), ("PostgreSQL", "postgresql"), ("MySQL", "mysql"),
                       ("Oracle", "=ORA")]),
     (0, "TOOLS", [("Git", "git"), ("Postman", "postman"), ("Jira", "jira"), ("n8n", "n8n")]),
-    (1, "SECURITY & AUTH", [("JWT", "jsonwebtokens"), ("OAuth2", "=OA2"), ("RBAC", "=RBAC"),
-                            ("Keycloak", "keycloak"), ("OWASP ZAP", "=ZAP"), ("Kali", "kalilinux")]),
-    (1, "DEVSECOPS & CLOUD", [("Jenkins", "jenkins"), ("Actions", "githubactions"), ("Docker", "docker"),
-                              ("Kubernetes", "kubernetes"), ("SonarQube", "sonarqube"), ("Trivy", "trivy")]),
+    (1, "SECURITY & AUTH", [("Keycloak", "keycloak"), ("OAuth2", "=OA2"), ("TOTP MFA", "=MFA"),
+                            ("OWASP ZAP", "=ZAP"), ("Burp Suite", "=BURP"), ("Kali", "kalilinux")]),
+    (1, "DEVSECOPS & CI/CD", [("Jenkins", "jenkins"), ("Actions", "githubactions"), ("GitLab CI", "gitlab"),
+                              ("SonarQube", "sonarqube"), ("Trivy", "trivy"), ("CodeQL", "=CQL")]),
+    (1, "CLOUD & CONTAINERS", [("Docker", "docker"), ("Kubernetes", "kubernetes"), ("Helm", "helm"),
+                               ("OpenStack", "openstack"), ("AWS", "=AWS"), ("Nexus", "=NXS")]),
     (1, "NETWORK & OS", [("Cisco", "cisco"), ("pfSense", "pfsense"), ("Wireshark", "wireshark"),
                          ("VLANs", "=VLAN"), ("Ubuntu", "ubuntu"), ("GNS3", "=GNS3")]),
     (1, "OBSERVABILITY", [("Grafana", "grafana"), ("Prometheus", "prometheus"), ("Loki", "=LOKI"),
-                          ("Wazuh", "=WZH")]),
+                          ("Wazuh", "=WZH"), ("Zabbix", "=ZBX")]),
 ]
 
 ACHIEVEMENTS = [  # icon, title, subtitle, points
